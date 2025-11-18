@@ -1,0 +1,161 @@
+/* Box model */
+* { box-sizing: border-box; }
+
+/* Body */
+body { background-color: floralwhite;
+       font-family: Verdana, Geneva, Tahoma, sans-serif; 
+       margin: 10px; 
+       padding: 70px;; 
+     }
+
+/* Heading */
+h1 { text-align: center; 
+     color: darkslategray; 
+     animation: fadeIn 2s ease-in-out; 
+   }
+
+/* Nav bar */
+ul { display:flex;
+   justify-content: space-evenly; 
+   list-style:none;
+   z-index: 1;
+   padding:10px;
+   margin: 1px;
+   border:2px solid darkslategray; 
+   background-color:cornsilk;
+   position:sticky; 
+   top:0;
+   animation: slideIn 1s ease-out;
+   }
+ul li { margin:0 10px; }
+a { color:coral;
+    text-decoration:none; 
+    font-weight:bold;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+   }
+a:hover { color:darkslategray; 
+          border-bottom: 2px solid coral; 
+        }
+/* Sections */
+section { margin-left: 40px; 
+          margin-right: 40px;
+        }
+/* Table */
+table { width:100%; border-collapse: collapse; }
+table, th, td { border:1px solid coral; }
+th, td { padding:40px; 
+         text-align:center;
+         color:white;
+         position:relative; 
+       }
+tr td:first-child { font-weight:bold; }
+/* background food*/
+.Qabli{ background-image:url("img/Qabli.jpg"); }
+.kabab{ background-image:url("img/Kabab.jpg"); }
+.chapli{ background-image:url("img/Chapli\ Kabab.jpg"); }
+.bolani{ background-image:url("img/Bolani.jpg"); }
+.Qabli,.kabab,.chapli,.bolani
+{ 
+   background-size:cover; 
+   background-position:center; 
+}
+.Qabli td,.kabab td,.chapli td,.bolani td
+{
+    background-color: rgba(0,0,0,0.5); 
+}
+.Qabli:hover,.kabab:hover,.chapli:hover,.bolani:hover
+{ 
+   transform:scale(1.05);
+   filter:brightness(1.1);
+   transition: transform 0.3s, filter 0.3s;
+}
+/* Contact form */
+form
+{ 
+   border:1px solid darkslategray;
+   padding:10px;
+   margin:10px 0; 
+   display:flex;
+   flex-direction:column; 
+}
+input, textarea 
+{ 
+    margin:5px 0;
+    padding:5px;
+    border:1px solid white;
+    width:100%;
+    transition: box-shadow 0.3s, border-color 0.3s; 
+}
+input:focus, textarea:focus 
+{ 
+   border-color:coral;
+   box-shadow:0 0 10px rgba(231,111,81,0.5); 
+}
+
+/* Submit button */
+input[type="submit"] 
+{ 
+   background-color:coral;
+   color:white;
+   font-weight:bold;
+   border:none;
+   cursor:pointer;
+   transition: transform 0.3s, background-color 0.3s; 
+}
+input[type="submit"]:hover 
+{ 
+   background-color:darkslategray;
+   transform: scale(1.05); 
+}
+input[type="submit"]:active 
+{ 
+   transform: scale(0.95); 
+}
+/* Animations */
+@keyframes slideIn 
+{ 
+   from 
+   { 
+      transform: translateY(-100%);
+      opacity:0; 
+   } to 
+   { 
+      transform:translateY(0);
+      opacity:1;
+   } 
+}
+@keyframes fadeIn 
+{ 
+   from 
+   { 
+      opacity:0;
+   } to
+    { 
+      opacity:1; 
+    } 
+}
+/* Responsive */
+@media(max-width:768px)
+{ body{background-color:mintcream;}
+ ul
+ {
+   flex-direction:column;
+   align-items:center;
+ }
+  table, th, td
+  {
+    font-size:14px;
+    padding:15px;
+   }
+   form
+   {
+      width:100%;
+   } 
+}
+@media(max-width:480px)
+{ 
+   body{background-color:Goldenrod;}
+   h1{font-size:18px;}
+   ul{font-size:14px;} 
+   footer p{display:none;} 
+}

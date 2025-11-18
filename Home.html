@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Bites Restaurant</title>
+
+    <style>
+        body {
+             background-color: floralwhite; 
+             font-family: Arial, Helvetica, sans-serif; 
+             margin: 10px; 
+             padding: 70px; 
+        }
+        h1 { text-align: center;
+             color: darkslategrey; 
+             animation: fadeIn 2s ease-in-out;
+             }
+        a { color: coral;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-weight:bold;
+          }
+        a:hover { color:darkslategrey;
+                  border-bottom: 2px solid coral;
+                }
+
+        p { padding: 10px; 
+            background-color:floralwhite;
+          }
+        @keyframes fadeIn
+         { 
+            from 
+            { opacity: 0; }
+             to 
+             { opacity: 1; } 
+         }
+
+        ul 
+        { display: flex;
+          justify-content: space-evenly;
+          list-style: none;
+          padding: 10px;
+          margin: 1;
+          border: 2px solid darkslategrey;
+          background-color:cornsilk ;
+          position: sticky;
+          top: 0; 
+          animation: slideIn 1s ease-out; 
+        }
+        ul li { margin: 0 10px; }
+        @keyframes slideIn 
+        { 
+            from 
+            { 
+                transform: translateY(-100%); 
+                opacity: 0; 
+            } to 
+            { 
+                transform: translateY(0);
+                opacity: 1;
+            } 
+        }
+
+        @media(max-width:768px)
+        { 
+            body { background-color: mintcream; }
+            ul 
+            {
+                 flex-direction: column;
+                  align-items: center;
+            } 
+        }
+         @media(max-width:480px) {
+            body { background-color: goldenrod; } 
+            h1 { font-size: 18px; }
+            ul { font-size: 14px; }
+         }
+    </style>
+</head>
+<body>
+    <h1>Delicious Bites Restaurant</h1>
+
+    <!-- Navigation -->
+    <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="menu.html#contact">Contact</a></li>
+    </ul>
+
+    <!-- Welcome message -->
+    <p>Welcome to Our Restaurant! We are so happy to have you here. Let us make your day delicious and memorable.</p>
+</body>
+</html>
